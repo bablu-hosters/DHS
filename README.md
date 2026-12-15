@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Thanks for downloading this theme!
 
 ## Other Useful Links
@@ -23,3 +24,6 @@ Alternatively, here's our top most trending and selling items:
 * [**Mega Discount**](https://themewagon.com/themes/mega-discount-bundle/) - A bundle of 26 HTML5 templates; best value for your money. 
 
 
+=======
+# DHS
+>>>>>>> 0c4ce2bb155f230e285736173763b226812ae788
